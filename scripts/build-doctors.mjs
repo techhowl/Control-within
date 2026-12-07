@@ -16,8 +16,8 @@ import { fileURLToPath } from "node:url";
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const SRC = resolve(ROOT, "docs/Doctors_Geocoded.md");
 const OUT = resolve(ROOT, "src/data/doctors.json");
-// Roster size after the FPA India centres: 195 + 5 additions.
-const EXPECTED = 200;
+// Roster size after the December intake: 200 + 30 additions.
+const EXPECTED = 230;
 
 const HEADING = /^###\s+\d+\.\s*(.+?)\s*$/; // "### 1. Dr. Sheetal Jindal"
 const ROW = /^\|\s*\*\*(.+?)\*\*\s*\|\s*(.*?)\s*\|\s*$/; // "| **SDPID** | 8220 |"

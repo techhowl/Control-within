@@ -1,8 +1,8 @@
 # Doctors Geocoded List
 
-> **Total**: 200 doctors  |  **Geocoded**: 200  |  **Not found**: 0
+> **Total**: 252 doctors  |  **Geocoded**: 252  |  **Not found**: 0
 > Source: Nominatim / OpenStreetMap  |  Country filter: India
-> Last update: FPA India centres — 5 added (195 → 200).
+> Last update: 8 December intake — 22 added (230 → 252); 1 source row rejected as a duplicate SDPID.
 
 ---
 
@@ -210,6 +210,58 @@
 | 198 | 90003 | Ms. Rekha | Bengaluru | Karnataka | 560027 | `12.949129` | `77.596784` |
 | 199 | 90004 | Ms. Nirmila | Agra | WestUP | 282010 | `27.177336` | `77.989297` |
 | 200 | 90005 | Dr. Prabhavi | Hyderabad | Telangana | 500082 | `17.426722` | `78.452470` |
+| 201 | 6852 | Dr. Kalpana Choudhary | Guwahati | Assam | 781022 | `26.129939` | `91.809200` |
+| 202 | 8264 | Dr. Deepti Singla | Mohali | CH | 160104 | `30.660995` | `76.882277` |
+| 203 | 9041 | Dr. Nisha Jha | Ranchi | Jharkhand | 834001 | `23.361014` | `85.310186` |
+| 204 | 3058 | Dr. Smriti Raj | Ranchi | Jharkhand | 835303 | `23.363329` | `85.251168` |
+| 205 | 6844 | Dr. Surbhi Chatterjee | Ranchi | Jharkhand | 834002 | `23.348949` | `85.305208` |
+| 206 | 9281 | Dr Aysha Azmidah | Bengaluru | Karnataka | 560097 | `13.081954` | `77.555072` |
+| 207 | 7898 | Dr Nandini M Hadalagi | Bengaluru | Karnataka | 560073 | `13.047954` | `77.500142` |
+| 208 | 8800 | Dr. Latha N | Bengaluru | Karnataka | 560070 | `12.926867` | `77.563719` |
+| 209 | 9272 | Dr. Mamatha P | Bengaluru | Karnataka | 560098 | `12.927441` | `77.515522` |
+| 210 | 9461 | Dr. Mehnaz Rashid | Bengaluru | Karnataka | 560045 | `13.037411` | `77.608206` |
+| 211 | 9125 | Dr. Pooja Patil | Bengaluru | Karnataka | 560077 | `13.061360` | `77.649389` |
+| 212 | 9177 | Dr. Prathibha T | Bengaluru | Karnataka | 560043 | `13.014854` | `77.638203` |
+| 213 | 6626 | Dr. Shwetha Yadav | Bengaluru | Karnataka | 560043 | `13.017131` | `77.643294` |
+| 214 | 9306 | Dr. Sitara | Bengaluru | Karnataka | 560064 | `13.097804` | `77.581189` |
+| 215 | 9192 | Dr. Supritha Rangaswamy | Bengaluru | Karnataka | 560077 | `13.052250` | `77.631615` |
+| 216 | 8317 | Dr. Usha Vikrant | Bengaluru | Karnataka | 560098 | `12.914898` | `77.521042` |
+| 217 | 9412 | Dr. Vandhana Krishna | Kolar | Karnataka | 563101 | `13.137138` | `78.136457` |
+| 218 | 9291 | Dr. Vyshnavi | Bengaluru | Karnataka | 560049 | `13.000546` | `77.675456` |
+| 219 | 9226 | Dr. Yasmin Imdad | Bengaluru | Karnataka | 560048 | `12.989910` | `77.701126` |
+| 220 | 8803 | Dr. Hemavathy | Kolar | Karnataka | 563101 | `13.135989` | `78.128059` |
+| 221 | 7841 | Dr. Anita Sharma | Ghaziabad | NCR | 201009 | `28.634614` | `77.333023` |
+| 222 | 6678 | Dr. Bhavya Rathore | Ghaziabad | NCR | 201012 | `28.634614` | `77.333023` |
+| 223 | 6669 | Dr. D.D.Verma | Ghaziabad | NCR | 201019 | `28.638047` | `77.364417` |
+| 224 | 9104 | Dr. Kavita Sharma | Ghaziabad | NCR | 201204 | `28.832071` | `77.577087` |
+| 225 | 6672 | Dr. Monika Agrawal | Ghaziabad | NCR | 201010 | `28.634614` | `77.333023` |
+| 226 | 3032 | Dr. Seema Varsney | Ghaziabad | NCR | 201005 | `28.679745` | `77.357654` |
+| 227 | 91001 | Dr. Anju Garg | Ludhiana | Punjab | 141013 | `30.880634` | `75.813960` |
+| 228 | 9162 | Dr. Anju Singla | Ludhiana | Punjab | 141008 | `30.931953` | `75.840414` |
+| 229 | 8414 | Dr. Meena Ugale | Hyderabad | Telangana | 500063 | `17.403607` | `78.475363` |
+| 230 | 8106 | Dr. Anu Shree Rawat | Agra | WestUP | 282002 | `27.199435` | `78.005901` |
+| 231 | 6833 | Dr. Sabri Bhattacharya | Bhubaneswar | Odisha | 751015 | `20.293486` | `85.811294` |
+| 232 | 8642 | Dr. Bandita Priyadarshini | Bhubaneswar | Odisha | 751025 | `20.296403` | `85.874518` |
+| 233 | 8894 | Dr. Samikshya Nanda | Bhubaneswar | Odisha | 751002 | `20.231902` | `85.836655` |
+| 234 | 9347 | Dr. Abhipsa Mishra | Bhubaneswar | Odisha | 751021 | `20.329461` | `85.808881` |
+| 235 | 6576 | Dr. M.K. Dash | Bhubaneswar | Odisha | 751007 | `20.295399` | `85.843318` |
+| 236 | 8643 | Dr. Tapan Pattanaik | Bhubaneswar | Odisha | 751003 | `20.283022` | `85.773019` |
+| 237 | 6588 | Dr. Sandhyarani Pattanaik | Bhubaneswar | Odisha | 751009 | `20.257103` | `85.828949` |
+| 238 | 8860 | Dr. Abhsipa Mishra | Bhubaneswar | Odisha | 751021 | `20.322767` | `85.800488` |
+| 239 | 9356 | Dr. Sasmita Kumari Sahoo | Bhubaneswar | Odisha | 751025 | `20.296403` | `85.874518` |
+| 240 | 8777 | Dr. Sreya Pattanaik | Bhubaneswar | Odisha | 751010 | `20.302687` | `85.862913` |
+| 241 | 6837 | Dr. Mamta Tripathy | Bhubaneswar | Odisha | 751002 | `20.216904` | `85.852435` |
+| 242 | 6580 | Dr. Monalisa Nayak | Bhubaneswar | Odisha | 751009 | `20.24837` | `85.841519` |
+| 243 | 9772 | Dr. Neelam Dubey | Bhubaneswar | Odisha | 751016 | `20.327675` | `85.818288` |
+| 244 | 6600 | Dr. Smita Sarangi | Bhubaneswar | Odisha | 751015 | `20.283191` | `85.81867` |
+| 245 | 6607 | Dr. Sujit Kumar Behera | Bhubaneswar | Odisha | 751016 | `20.283191` | `85.81867` |
+| 246 | 9137 | Dr. Shweta Mohanty | Bhubaneswar | Odisha | 751016 | `20.327675` | `85.818288` |
+| 247 | 9773 | Dr. Shashi Shankar Behera | Bhubaneswar | Odisha | 751021 | `20.329461` | `85.808881` |
+| 248 | 9774 | Dr. Shikha Singh | Bhubaneswar | Odisha | 751015 | `20.283191` | `85.81867` |
+| 249 | 91002 | Dr. S Swapna Rani | Hyderabad | Telangana | 500084 | `17.458791` | `78.373056` |
+| 250 | 91003 | Dr. M.S.R. Kirti | Hyderabad | Telangana | 500062 | `17.483271` | `78.552379` |
+| 251 | 91004 | Dr. M. Pallavi Prasad | Hyderabad | Telangana | 500062 | `17.483271` | `78.552379` |
+| 252 | 8477 | Dr. Y Indira | Hyderabad | Telangana | 500044 | `17.401935` | `78.509581` |
 
 ---
 
@@ -3016,17 +3068,748 @@
 | **Latitude** | `17.426722` |
 | **Longitude** | `78.452470` |
 
+### 201. Dr. Kalpana Choudhary
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 6852 |
+| **State** | Assam |
+| **City** | Guwahati |
+| **Pincode** | 781022 |
+| **Phone** | 8416017575 |
+| **Address** | Healthy City Hospital; opp. Bodoland Guest House, Uday Nagar, Khanapara, Guwahati, Assam 781022 |
+| **Latitude** | `26.129939` |
+| **Longitude** | `91.809200` |
+
+### 202. Dr. Deepti Singla
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 8264 |
+| **State** | CH |
+| **City** | Mohali |
+| **Pincode** | 160104 |
+| **Phone** | 8146259653 |
+| **Address** | Ojas Hospital, Panchkula |
+| **Latitude** | `30.660995` |
+| **Longitude** | `76.882277` |
+
+### 203. Dr. Nisha Jha
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 9041 |
+| **State** | Jharkhand |
+| **City** | Ranchi |
+| **Pincode** | 834001 |
+| **Phone** | 9469636830 |
+| **Address** | Astha Mother And Child Care Hospital; Harmu Housing Colony, Nizam Nagar, Hindpiri, Ranchi, Jharkhand 834001 |
+| **Latitude** | `23.361014` |
+| **Longitude** | `85.310186` |
+
+### 204. Dr. Smriti Raj
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 3058 |
+| **State** | Jharkhand |
+| **City** | Ranchi |
+| **Pincode** | 835303 |
+| **Phone** | 6291389320 |
+| **Address** | KALPATARU HOSPITAL, Kathal More Chowk, Opposite Jrg Bank(Lalgutwa Branch, Simdega Gumla Ranchi Road-835303 (Opposite Jrg Bank(Lalgutwa Branch) |
+| **Latitude** | `23.363329` |
+| **Longitude** | `85.251168` |
+
+### 205. Dr. Surbhi Chatterjee
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 6844 |
+| **State** | Jharkhand |
+| **City** | Ranchi |
+| **Pincode** | 834002 |
+| **Phone** | 9835127301 |
+| **Address** | Chaterjee Nursing Home and Kidney Hospital, 46,Ashok Puram, Opp Gate No-4. Ashok Nagar, Ranchi-Jharkhand-834002 |
+| **Latitude** | `23.348949` |
+| **Longitude** | `85.305208` |
+
+### 206. Dr Aysha Azmidah
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 9281 |
+| **State** | Karnataka |
+| **City** | Bengaluru |
+| **Pincode** | 560097 |
+| **Phone** | 9611445431 |
+| **Address** | Dr Azmi's Women and Child Clinic, No 131, 6th Cross, Vinayaka Nagar, Maruthi Layout, Singapura Main Road, M S Palya, Bangalore- 560097 |
+| **Latitude** | `13.081954` |
+| **Longitude** | `77.555072` |
+
+### 207. Dr Nandini M Hadalagi
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 7898 |
+| **State** | Karnataka |
+| **City** | Bengaluru |
+| **Pincode** | 560073 |
+| **Phone** | 7975697629 |
+| **Address** | Nandini Hospital, No 112, Rukmini Nagar, Nelagadrenahalli Main Road, Nagasandra Post, Bangalore -560073 |
+| **Latitude** | `13.047954` |
+| **Longitude** | `77.500142` |
+
+### 208. Dr. Latha N
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 8800 |
+| **State** | Karnataka |
+| **City** | Bengaluru |
+| **Pincode** | 560070 |
+| **Phone** | 9880310661 |
+| **Address** | Swastha Health care; No 6-9, M VS Arcade, Puttalingaiah Road, R K Layout, Banashankari 2nd Stage, Padmanabhnagar, Bangalore-560070 |
+| **Latitude** | `12.926867` |
+| **Longitude** | `77.563719` |
+
+### 209. Dr. Mamatha P
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 9272 |
+| **State** | Karnataka |
+| **City** | Bengaluru |
+| **Pincode** | 560098 |
+| **Phone** | 9986221661 |
+| **Address** | Sankalpa Clinic; Jnanaskshi Arcade, Opp Sri Jnanakshi Vidya Mandir, Rajarajeshwari Nagar, Bangalore-560098 |
+| **Latitude** | `12.927441` |
+| **Longitude** | `77.515522` |
+
+### 210. Dr. Mehnaz Rashid
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 9461 |
+| **State** | Karnataka |
+| **City** | Bengaluru |
+| **Pincode** | 560045 |
+| **Phone** | 6362064109 |
+| **Address** | Wellstar polyclinic & Diagnostic centre - Physician, Gynecologist, Orthopedician and Dermatologist On Apollo 24|7; 5/2, 8th A Cross Rd, Kanaka Nagar, Hebbal, Bengaluru, Karnataka 560045 |
+| **Latitude** | `13.037411` |
+| **Longitude** | `77.608206` |
+
+### 211. Dr. Pooja Patil
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 9125 |
+| **State** | Karnataka |
+| **City** | Bengaluru |
+| **Pincode** | 560077 |
+| **Phone** | 8095306888 |
+| **Address** | Ovum Hospital; 2nd Floor, 33/4, Hennur Main Road, Kothanur,Bangalore- 560077 |
+| **Latitude** | `13.061360` |
+| **Longitude** | `77.649389` |
+
+### 212. Dr. Prathibha T
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 9177 |
+| **State** | Karnataka |
+| **City** | Bengaluru |
+| **Pincode** | 560043 |
+| **Phone** | 9164399999 |
+| **Address** | North bangalore hospitel,behind bmtc bus dipo,kammanahalli,bengalore |
+| **Latitude** | `13.014854` |
+| **Longitude** | `77.638203` |
+
+### 213. Dr. Shwetha Yadav
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 6626 |
+| **State** | Karnataka |
+| **City** | Bengaluru |
+| **Pincode** | 560043 |
+| **Phone** | 9535559992 |
+| **Address** | Ovum Hospitals, 916, 5th A Cross Rd, HRBR Layout 1st Block, Kalyan Nagar, Bengaluru, Karnataka 560043 |
+| **Latitude** | `13.017131` |
+| **Longitude** | `77.643294` |
+
+### 214. Dr. Sitara
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 9306 |
+| **State** | Karnataka |
+| **City** | Bengaluru |
+| **Pincode** | 560064 |
+| **Phone** | 8527013479 |
+| **Address** | Aviksha hospital,new town,nes yelahanka |
+| **Latitude** | `13.097804` |
+| **Longitude** | `77.581189` |
+
+### 215. Dr. Supritha Rangaswamy
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 9192 |
+| **State** | Karnataka |
+| **City** | Bengaluru |
+| **Pincode** | 560077 |
+| **Phone** | 6361135070 |
+| **Address** | Cloudnine Hospital; Thanisandra Main Rd, Guruprasad Nilaya, Thanisandra Village, RK Hegde Nagar, Bengaluru, Karnataka 560077 |
+| **Latitude** | `13.052250` |
+| **Longitude** | `77.631615` |
+
+### 216. Dr. Usha Vikrant
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 8317 |
+| **State** | Karnataka |
+| **City** | Bengaluru |
+| **Pincode** | 560098 |
+| **Phone** | 9606252710 |
+| **Address** | Usha Vikranth Diagnostic Centre & Hospital, Kempegowda Road, 4th Stage, RR Nagar, Bengaluru, Karnataka 560098 |
+| **Latitude** | `12.914898` |
+| **Longitude** | `77.521042` |
+
+### 217. Dr. Vandhana Krishna
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 9412 |
+| **State** | Karnataka |
+| **City** | Kolar |
+| **Pincode** | 563101 |
+| **Phone** | 9845618077 |
+| **Address** | Shreya Hospital; 2nd Main Road, Shanaishwara Swamy Temple Opposite Road, Behind Tirumala Dairy, Fort Area, Kolar, Karnataka - 563101 |
+| **Latitude** | `13.137138` |
+| **Longitude** | `78.136457` |
+
+### 218. Dr. Vyshnavi
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 9291 |
+| **State** | Karnataka |
+| **City** | Bengaluru |
+| **Pincode** | 560049 |
+| **Phone** | 9986777881 |
+| **Address** | ovum hospital,2nd floor,venkatadri complex,old madras road,krishnarajpura,bengaluru. |
+| **Latitude** | `13.000546` |
+| **Longitude** | `77.675456` |
+
+### 219. Dr. Yasmin Imdad
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 9226 |
+| **State** | Karnataka |
+| **City** | Bengaluru |
+| **Pincode** | 560048 |
+| **Phone** | 8971180222 |
+| **Address** | Mom and More clinic; white field road,Brigade metropolis, garudachar palya, mahadevpura, bengalure-560048 |
+| **Latitude** | `12.989910` |
+| **Longitude** | `77.701126` |
+
+### 220. Dr. Hemavathy
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 8803 |
+| **State** | Karnataka |
+| **City** | Kolar |
+| **Pincode** | 563101 |
+| **Phone** | 9845899305 |
+| **Address** | New Kolar Nursing Home; Aishwarya Infertility and Endoscopy Specialist clinic, Kuvempu Nagar, Kolar, Karnataka 563101 |
+| **Latitude** | `13.135989` |
+| **Longitude** | `78.128059` |
+
+### 221. Dr. Anita Sharma
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 7841 |
+| **State** | NCR |
+| **City** | Ghaziabad |
+| **Pincode** | 201009 |
+| **Phone** | 9871299276 |
+| **Address** | MAX Hospital Vaishali |
+| **Latitude** | `28.634614` |
+| **Longitude** | `77.333023` |
+
+### 222. Dr. Bhavya Rathore
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 6678 |
+| **State** | NCR |
+| **City** | Ghaziabad |
+| **Pincode** | 201012 |
+| **Phone** | 9953811238 |
+| **Address** | Max Hospital, W-3, Ashok Marg, near Radisson Blu Hotel, Sector-1, Vaishali, Ghaziabad, Uttar Pradesh 201012 |
+| **Latitude** | `28.634614` |
+| **Longitude** | `77.333023` |
+
+### 223. Dr. D.D.Verma
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 6669 |
+| **State** | NCR |
+| **City** | Ghaziabad |
+| **Pincode** | 201019 |
+| **Phone** | 9310247181 |
+| **Address** | MAX HOSPITAL & MAYA CLINIC INDRA PURAM Pin code -201019 & 201014 |
+| **Latitude** | `28.638047` |
+| **Longitude** | `77.364417` |
+
+### 224. Dr. Kavita Sharma
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 9104 |
+| **State** | NCR |
+| **City** | Ghaziabad |
+| **Pincode** | 201204 |
+| **Phone** | 6307607069 |
+| **Address** | Suraya Hospital; Modinagar |
+| **Latitude** | `28.832071` |
+| **Longitude** | `77.577087` |
+
+### 225. Dr. Monika Agrawal
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 6672 |
+| **State** | NCR |
+| **City** | Ghaziabad |
+| **Pincode** | 201010 |
+| **Phone** | 8130337452 |
+| **Address** | Max Hospital vaishali -Pin code-201010 |
+| **Latitude** | `28.634614` |
+| **Longitude** | `77.333023` |
+
+### 226. Dr. Seema Varsney
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 3032 |
+| **State** | NCR |
+| **City** | Ghaziabad |
+| **Pincode** | 201005 |
+| **Phone** | 7827305764 |
+| **Address** | Varsney clinic; L-216, Lajpat Nagar, Om nagar Mohan Nagar, Rajendra Nagar, Sahibabad, Ghaziabad, Uttar Pradesh 201005 |
+| **Latitude** | `28.679745` |
+| **Longitude** | `77.357654` |
+
+### 227. Dr. Anju Garg
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 91001 |
+| **State** | Punjab |
+| **City** | Ludhiana |
+| **Pincode** | 141013 |
+| **Phone** | 9646020131 |
+| **Address** | Dr. Anju's Clinic; SBS Nagar, Ludhiana 141013 |
+| **Latitude** | `30.880634` |
+| **Longitude** | `75.813960` |
+
+### 228. Dr. Anju Singla
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 9162 |
+| **State** | Punjab |
+| **City** | Ludhiana |
+| **Pincode** | 141008 |
+| **Phone** | 9872412585 |
+| **Address** | Singla Nursing Home, New Sabzi Mandi, salem Tabri, Ludhiana |
+| **Latitude** | `30.931953` |
+| **Longitude** | `75.840414` |
+
+### 229. Dr. Meena Ugale
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 8414 |
+| **State** | Telangana |
+| **City** | Hyderabad |
+| **Pincode** | 500063 |
+| **Phone** | 7207247111 |
+| **Address** | KIRLOSKAR HOSPITAL, BASHIR BAGH, OPP OLD GANDHI MEDICAL COLLEGE, 5-9-47/A, Hyderabad, Telangana, 500063 |
+| **Latitude** | `17.403607` |
+| **Longitude** | `78.475363` |
+
+### 230. Dr. Anu Shree Rawat
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 8106 |
+| **State** | WestUP |
+| **City** | Agra |
+| **Pincode** | 282002 |
+| **Phone** | 9528821838 |
+| **Address** | Church Rd, Rambagh, Ramnagar Colony, Civil Lines, Agra, Uttar Pradesh 282002 |
+| **Latitude** | `27.199435` |
+| **Longitude** | `78.005901` |
+
+### 231. Dr. Sabri Bhattacharya
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 6833 |
+| **State** | Odisha |
+| **City** | Bhubaneswar |
+| **Pincode** | 751015 |
+| **Phone** | 9437480666 |
+| **Alt Phone** | 9090963722 |
+| **Address** | Usthi Hospital Bhuabneswar |
+| **Latitude** | `20.293486` |
+| **Longitude** | `85.811294` |
+
+### 232. Dr. Bandita Priyadarshini
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 8642 |
+| **State** | Odisha |
+| **City** | Bhubaneswar |
+| **Pincode** | 751025 |
+| **Phone** | 9937242991 |
+| **Address** | Novo care women's clinic; Plot no: 1052/1289, Canal Rd, Nigamananda Nagar, GGP, Bhubaneswar, Odisha 751025 |
+| **Latitude** | `20.296403` |
+| **Longitude** | `85.874518` |
+
+### 233. Dr. Samikshya Nanda
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 8894 |
+| **State** | Odisha |
+| **City** | Bhubaneswar |
+| **Pincode** | 751002 |
+| **Phone** | 6371083816 |
+| **Address** | Cura Neuro & Gyanaecare, Infront Of Amber Show Room, Near Nuagaon Petrol Pump,Lingipur,BBSR |
+| **Latitude** | `20.231902` |
+| **Longitude** | `85.836655` |
+
+### 234. Dr. Abhipsa Mishra
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 9347 |
+| **State** | Odisha |
+| **City** | Bhubaneswar |
+| **Pincode** | 751021 |
+| **Phone** | 6370704001 |
+| **Address** | UTKAL HEALTHCARE PRIVATE LIMITED; PLOT NO- C/3,NILADRI VIHAR,CHANDRASEKHARPUR, BHUBANESWAR, ORISSA |
+| **Latitude** | `20.329461` |
+| **Longitude** | `85.808881` |
+
+### 235. Dr. M.K. Dash
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 6576 |
+| **State** | Odisha |
+| **City** | Bhubaneswar |
+| **Pincode** | 751007 |
+| **Phone** | 9437960744 |
+| **Address** | Sparsh hospital |
+| **Latitude** | `20.295399` |
+| **Longitude** | `85.843318` |
+
+### 236. Dr. Tapan Pattanaik
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 8643 |
+| **State** | Odisha |
+| **City** | Bhubaneswar |
+| **Pincode** | 751003 |
+| **Phone** | 9937550082 |
+| **Address** | Sum Ultimate, K8, Kalinga Nagar, Ghatikia, BBSR |
+| **Latitude** | `20.283022` |
+| **Longitude** | `85.773019` |
+
+### 237. Dr. Sandhyarani Pattanaik
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 6588 |
+| **State** | Odisha |
+| **City** | Bhubaneswar |
+| **Pincode** | 751009 |
+| **Phone** | 9437257813 |
+| **Address** | Stree clinic, Ashok nagar |
+| **Latitude** | `20.257103` |
+| **Longitude** | `85.828949` |
+
+### 238. Dr. Abhsipa Mishra
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 8860 |
+| **State** | Odisha |
+| **City** | Bhubaneswar |
+| **Pincode** | 751021 |
+| **Phone** | 9692030258 |
+| **Address** | Utkal Hospital, Defence Colony, Chandrsekhar Pur,BBSR |
+| **Latitude** | `20.322767` |
+| **Longitude** | `85.800488` |
+
+### 239. Dr. Sasmita Kumari Sahoo
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 9356 |
+| **State** | Odisha |
+| **City** | Bhubaneswar |
+| **Pincode** | 751025 |
+| **Phone** | 8319284743 |
+| **Address** | Hi-Tech Medcial College & Hospital |
+| **Latitude** | `20.296403` |
+| **Longitude** | `85.874518` |
+
+### 240. Dr. Sreya Pattanaik
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 8777 |
+| **State** | Odisha |
+| **City** | Bhubaneswar |
+| **Pincode** | 751010 |
+| **Phone** | 6371435864 |
+| **Address** | Blue Wheel Hospital, Mancheswar Industrial Estate, BBSR |
+| **Latitude** | `20.302687` |
+| **Longitude** | `85.862913` |
+
+### 241. Dr. Mamta Tripathy
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 6837 |
+| **State** | Odisha |
+| **City** | Bhubaneswar |
+| **Pincode** | 751002 |
+| **Phone** | 9861032361 |
+| **Address** | Janani Hospital; Plot No 120/2457, Lingipur Chowk, near IndianOil, Lingipur, Bhubaneswar, Odisha 751002 |
+| **Latitude** | `20.216904` |
+| **Longitude** | `85.852435` |
+
+### 242. Dr. Monalisa Nayak
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 6580 |
+| **State** | Odisha |
+| **City** | Bhubaneswar |
+| **Pincode** | 751009 |
+| **Phone** | 9078289529 |
+| **Address** | Shree Hospital, Ravi talkies; Ankura Hospital |
+| **Latitude** | `20.24837` |
+| **Longitude** | `85.841519` |
+
+### 243. Dr. Neelam Dubey
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 9772 |
+| **State** | Odisha |
+| **City** | Bhubaneswar |
+| **Pincode** | 751016 |
+| **Phone** | 9011046230 |
+| **Address** | Plot No. - 119, District Center, Chandrasekharpur, Bhubaneswar, Odisha 751016 |
+| **Latitude** | `20.327675` |
+| **Longitude** | `85.818288` |
+
+### 244. Dr. Smita Sarangi
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 6600 |
+| **State** | Odisha |
+| **City** | Bhubaneswar |
+| **Pincode** | 751015 |
+| **Phone** | 9438174854 |
+| **Address** | Health village hospital , IRC Village |
+| **Latitude** | `20.283191` |
+| **Longitude** | `85.81867` |
+
+### 245. Dr. Sujit Kumar Behera
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 6607 |
+| **State** | Odisha |
+| **City** | Bhubaneswar |
+| **Pincode** | 751016 |
+| **Phone** | 9338104324 |
+| **Address** | Athana IVF Centre, IRC Village |
+| **Latitude** | `20.283191` |
+| **Longitude** | `85.81867` |
+
+### 246. Dr. Shweta Mohanty
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 9137 |
+| **State** | Odisha |
+| **City** | Bhubaneswar |
+| **Pincode** | 751016 |
+| **Phone** | 7555993512 |
+| **Address** | Ahana Gynec Care; Plot No. - 119, District Center, Chandrasekharpur, Bhubaneswar, Odisha 751016 |
+| **Latitude** | `20.327675` |
+| **Longitude** | `85.818288` |
+
+### 247. Dr. Shashi Shankar Behera
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 9773 |
+| **State** | Odisha |
+| **City** | Bhubaneswar |
+| **Pincode** | 751021 |
+| **Phone** | 9437197047 |
+| **Address** | 309, Kailash Vihar, Sailashree Vihar, Chandrasekharpur, Bhubaneswar, Odisha 751021 |
+| **Latitude** | `20.329461` |
+| **Longitude** | `85.808881` |
+
+### 248. Dr. Shikha Singh
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 9774 |
+| **State** | Odisha |
+| **City** | Bhubaneswar |
+| **Pincode** | 751015 |
+| **Phone** | 9437063463 |
+| **Address** | VIP-133, IRC Village, Nayapalli, Bhubaneswar, Odisha 751015 |
+| **Latitude** | `20.283191` |
+| **Longitude** | `85.81867` |
+
+### 249. Dr. S Swapna Rani
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 91002 |
+| **State** | Telangana |
+| **City** | Hyderabad |
+| **Pincode** | 500084 |
+| **Phone** | 7702448041 |
+| **Address** | Sri Sai Holistic Hospital, Kondapur, Hyderabad 500084; also at Malla Reddy Hospital, 500055 (Mon-Sat, 10am-3pm) |
+| **Latitude** | `17.458791` |
+| **Longitude** | `78.373056` |
+
+### 250. Dr. M.S.R. Kirti
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 91003 |
+| **State** | Telangana |
+| **City** | Hyderabad |
+| **Pincode** | 500062 |
+| **Phone** | 9676083587 |
+| **Address** | Mayflower Hospital for Women and Children, Sainikpuri, Secunderabad 500062 |
+| **Latitude** | `17.483271` |
+| **Longitude** | `78.552379` |
+
+### 251. Dr. M. Pallavi Prasad
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 91004 |
+| **State** | Telangana |
+| **City** | Hyderabad |
+| **Pincode** | 500062 |
+| **Phone** | 8886767436 |
+| **Address** | Mayflower Hospital for Women and Children, Sainikpuri, Secunderabad 500062 |
+| **Latitude** | `17.483271` |
+| **Longitude** | `78.552379` |
+
+### 252. Dr. Y Indira
+
+| Field | Value |
+|-------|-------|
+| **Status** | ✅ Geocoded |
+| **SDPID** | 8477 |
+| **State** | Telangana |
+| **City** | Hyderabad |
+| **Pincode** | 500044 |
+| **Phone** | 8099866696 |
+| **Alt Phone** | 9346781348 |
+| **Address** | Shreya Shraddha Mother & Child Clinic, Vidyanagar, Hyderabad 500044 |
+| **Latitude** | `17.401935` |
+| **Longitude** | `78.509581` |
+
 ---
 
 ## Geocoding Statistics
 
 | Metric | Value |
 |--------|------:|
-| Total doctors | 200 |
-| Successfully geocoded | 200 (100%) |
+| Total doctors | 252 |
+| Successfully geocoded | 252 (100%) |
 | Not found | 0 |
-| Carried over from previous build | 195 |
-| Added this build (FPA India centres) | 5 |
+| Carried over from previous build | 230 |
+| Added this build (8 December intake) | 22 |
+| Rejected — SDPID already on the roster | 1 |
 
 ### Build history
 
@@ -3037,6 +3820,8 @@
 | Referral intake | 0 | 31 | 194 |
 | October intake | 0 | 1 | 195 |
 | FPA India centres | 0 | 5 | 200 |
+| December intake | 0 | 30 | 230 |
+| 8 December intake | 0 | 22 | 252 |
 
 ### Coordinate precision
 
@@ -3047,10 +3832,25 @@ the DATA CAVEAT in `src/lib/doctors.js`.
 
 | Tier | Records | Applies to |
 |------|--------:|------------|
-| pincode polygon | 91 | August intake + referral intake |
-| landmark point | 3 | October intake (SDPID 8684); FPA India (90001, 90003) |
-| locality point | 3 | FPA India (90002, 90004, 90005) |
+| pincode polygon | 101 | August intake + referral intake; December (SDPID 6852); 8 December (9) |
+| landmark point | 21 | October intake (SDPID 8684); FPA India (90001, 90003); December (10); 8 December (8) |
+| locality point | 27 | FPA India (90002, 90004, 90005); December (19); 8 December (5) |
 | city centroid | 103 | original build |
+
+The December intake is the first batch geocoded **facility-first**: each address was queried for
+its named hospital or clinic, the hit checked against the source pincode and rejected when it
+named a different building, then retried as the locality the address spells out. Ten records
+sit on the clinic itself; nineteen on the neighbourhood it is in; one on a pincode polygon.
+Every December coordinate is within 9.7 km of its own source pincode centroid.
+
+The 8 December intake runs the same three tiers with one change: a facility or locality hit is
+accepted when **OSM's own postcode for it equals the source pincode**, whatever the distance, and
+otherwise only within 5 km (facility) or 8 km (locality) of the pincode centroid. The postcode
+test is what rescued SDPID 6833 — *Usthi Hospital & Research Centre* is in OSM at `751015`, the
+supplied pincode exactly, yet 6.0 km from what Nominatim returns as the `751015` centroid
+(Khandagiri). The building is right and the centroid is poor, so a distance-only check would have
+discarded the better coordinate. Eight of the 22 sit on the clinic itself, five on the locality
+the address spells out, nine on a pincode polygon.
 
 ### ⚠️ Records where city and pincode disagree
 
@@ -3067,9 +3867,18 @@ as supplied so it still matches the source database.
 | 9057 | Dr. Shaily Jain | Ludhiana | Raikot Tahsil (141109), ~38 km | referral |
 | 9068 | Dr. Ranvir Kaur | Ludhiana | Jagraon (142026), ~37 km | referral |
 | 9069 | Dr. Priti Gupta | Ludhiana | Jagraon (142026), ~37 km | referral |
+| 9412 | Dr. Vandhana Krishna | ~~Bengaluru~~ → **Kolar** | Kolar (563101), ~68 km | December |
 
 Jagraon and Raikot are tahsils of Ludhiana district, so "Ludhiana" is correct administratively
 even though the clinic sits well outside the city.
+
+**SDPID 9412 is the exception that was corrected, not kept.** The source lists Dr. Vandhana
+Krishna under `Bengaluru`, but both her pincode (`563101`) and her address (*Shreya Hospital,
+Fort Area, Kolar*) are Kolar — a different district, 68 km out. Keeping the city as supplied
+would let a Bengaluru request resolve to Kolar, the same failure mode that forced the 8684
+correction below, so `City` was set to **Kolar**. Kolar already carried a doctor (8803), so
+this adds no new city. Everything else in the table above keeps its supplied city, because
+those clinics sit inside their stated district.
 
 ### ⚠️ Source data issues
 
@@ -3139,48 +3948,213 @@ Both doctors are kept.
 (141002, referral) and in Agra (282007, August). Different cities, pincodes and phones.
 `findByName` narrows by city, so pass one when resolving this name.
 
+**December intake — SDPID 8829 collided with a doctor already on the roster.** The December
+database lists `8829` for *Dr. Anju Garg, Dr. Anju's Clinic, SBS Nagar, Ludhiana 141013*
+(phone `9646020131`). That SDPID was already held by *Dr. Anurag Jain, Dr. Zoni Jain Hospital,
+141001* (phone `9855503722`) — a different clinic, pincode and phone, so not a restatement of
+one person. Dr. Anurag Jain keeps `8829`; Dr. Anju Garg was issued **`91001`** from a fresh
+reserved block, chosen the same way the 900xx block was: clear of the real registry range
+(3004–9461) so no future SDPID can land on it. Replace it if her real SDPID surfaces. Her
+`Pincode` field is the supplied `141013`.
+
+**December intake — state label normalised for SDPID 8264.** The source gives Dr. Deepti
+Singla's state as `Chandigarh`; the roster spells that tri-city region `CH` (SDPID 8266 is the
+existing Mohali record). Stored as `CH` so `citiesWithDoctors` does not show one region under
+two names. The `City` field keeps the supplied `Mohali`.
+
+**December intake — address and pincode disagree on four records.** Each was geocoded from the
+**address**, which is the more specific of the two, with `Pincode` kept as supplied:
+
+| SDPID | Doctor | Pincode says | Address says | Geocoded to |
+|------:|--------|--------------|--------------|-------------|
+| 8264 | Dr. Deepti Singla | Mohali `160104` | *Ojas Hospital, Panchkula* | Ojas Hospital, Sector 26, Panchkula (`134116`), 3.5 km from the 160104 centroid |
+| 7841 | Dr. Anita Sharma | Ghaziabad city `201009` | *MAX Hospital Vaishali* | Max Vaishali (`201012`), 9.6 km out |
+| 6672 | Dr. Monika Agrawal | `201010`, written into the address itself | *Max Hospital vaishali* | Max Vaishali (`201012`), 2.7 km out |
+| 9291 | Dr. Vyshnavi | `560049` (Horamavu side) | *old madras road, krishnarajpura* | Krishnarajapuram (`560036`), 9.0 km out |
+
+**December intake — three doctors, one hospital.** SDPIDs `7841`, `6678` and `6672` all give a
+Max Hospital, Vaishali address under three different pincodes (`201009`, `201012`, `201010`).
+Only 6678 carries the full address — *W-3, Ashok Marg, near Radisson Blu, Sector-1, Vaishali,
+201012* — and it matches OSM's surveyed node for the hospital. All three now share that one
+point, `28.634614, 77.333023`, the same "one clinic, one coordinate" rule applied to Gaur City
+above. Their `Pincode` fields are left as supplied, so each still answers its own exact-pincode
+lookup.
+
+**December intake — SDPID 6852 is the one pincode-polygon record.** *Healthy City Hospital,
+Khanapara, Guwahati* is not in OSM by name, and Khanapara itself has no settlement node — the
+only Khanapara feature OSM returns is a proposed metro line. Geocoded to the `781022` centroid
+(Dispur) rather than to a railway alignment. Guwahati is the roster's first Assam city.
+
+**December intake — eleven facility searches returned the wrong building and were discarded.**
+Nominatim matches clinic names loosely across a city: *Nandini Hospital* in Nelagadrenahalli
+returned a Nandini milk parlour 6 km away, *Ovum Hospital, Hennur* and *ovum hospital, old
+madras road* both returned the Ovum branch in HSR Layout, *Cloudnine, Thanisandra* returned the
+Kanakapura Road branch, *Sankalpa Clinic, RR Nagar* returned a Sankalpa nursing home in
+Lakkasandra, and *Shreya Hospital, Kolar* first returned a Shreya Hospital in Kengeri. Each was
+caught by checking the hit's postcode against the source pincode and re-queried as a locality.
+Two name twins survived the check and are correct: SDPID 6626 really is at *Ovum Hospitals,
+HRBR Layout* and 9412 really is at *Shreya Hospital, Kolar*.
+
+**SDPID 9162 vs 8831 — similar names, different doctors.** *Dr. Anju Singla* (December,
+141008, Singla Nursing Home, Salem Tabri) and *Dr. Manu Singhla* (141001, Singla Hospital,
+Durga Puri) are both Ludhiana. Different given names, clinics, pincodes and phones.
+
 **Pincode `201012` absent from `src/data/pincodes.json` — upstream GeoNames defect.** GeoNames
 lists a *Kaushambi* post office for 201012 at longitude `79.7992`, roughly 230 km east of where
 it belongs (~`77.32`). `scripts/build-pincodes.mjs` averages a pincode's post offices, so that
 one bad row drags the centroid past the 75 km keep-radius and the pincode is dropped. No
-practical impact: 201012 now has a doctor (SDPID 6786), so `findByLocation` resolves it by
-exact pincode at tier 1 and never reaches the radius fallback.
+practical impact: 201012 now has doctors (SDPIDs 6786 and 6678), so `findByLocation` resolves
+it by exact pincode at tier 1 and never reaches the radius fallback.
+
+**Guwahati pincodes carry a district placeholder — upstream GeoNames defect.** Every `7810xx`
+post office in the GeoNames export sits at the identical point `26.118, 91.4061`: Japorigog,
+Dispur and Khanapara all share it, and it is ~33 km west of the city they name (Guwahati is
+~`26.14, 91.74`). So `src/data/pincodes.json` places the whole of Guwahati in the wrong place,
+and `findWithinRadius("781005")` measures 40.3 km to SDPID 6852 and returns null at the default
+30 km. No practical impact: `findByLocation` reaches the radius tier only after exact pincode,
+postal-district prefix and city name have all missed, and any Guwahati input clears one of
+those — `781005`, `781038`, `Guwahati` and `Dispur 781006` all resolve to 6852. The doctor's own
+coordinate is unaffected; it comes from Nominatim's `781022`, which is correct.
+
+**8 December intake — one source row rejected: SDPID `3004` is already on the roster.** The
+source lists *Dr. Mamata Nayak, Sanjukta Clinic, Cda Sector 7, Cuttack - 753014*, phone
+`9776907669`. SDPID `3004` already holds that doctor from the August intake with the **same
+name, same phone and the same address string**, so this is a restatement of an existing record,
+not a second doctor. The row was dropped and nothing was overwritten; the existing coordinate
+(`20.476559, 85.842496`) is kept, which is within 20 m of what the pincode returns today. This
+is the one record in the file where city and pincode disagree *and* the duplicate check fired —
+it is already listed in the city/pincode table above under the August batch.
+
+**8 December intake — SDPID `66` is a placeholder shared by three different doctors.** Rows 21–23
+of the source all carry `66` in the SDP ID column, with no state, for three distinct Hyderabad
+doctors at two different clinics:
+
+| Issued | Doctor | Clinic | Pincode | Phone |
+|-------:|--------|--------|--------:|-------|
+| `91002` | Dr. S Swapna Rani | Sri Sai Holistic Hospital, Kondapur | 500084 | 7702448041 |
+| `91003` | Dr. M.S.R. Kirti | Mayflower Hospital for Women and Children, Sainikpuri | 500062 | 9676083587 |
+| `91004` | Dr. M. Pallavi Prasad | Mayflower Hospital for Women and Children, Sainikpuri | 500062 | 8886767436 |
+
+`66` is also far below the real registry range (3004–9774), so it is a typed placeholder rather
+than a truncated ID. Storing all three under one SDPID would send the same `Doctor_SDPID` to Zoho
+for three different doctors, so each was issued an ID from the reserved block, the same way
+`91001` and the `900xx` FPA India block were. **Replace these with the real SDPIDs when they
+surface.** Their `State` was blank in the source and is stored as `Telangana`, from the supplied
+city.
+
+**8 December intake — Dr. Abhipsa Mishra (`9347`) and Dr. Abhsipa Mishra (`8860`) are kept as two
+records.** Both are Bhubaneswar `751021`, and both addresses name an Utkal facility — *Utkal
+Healthcare Private Limited, Niladri Vihar, Chandrasekharpur* and *Utkal Hospital, Defence Colony,
+Chandrasekharpur*. The names differ only by a transposition (*Abhipsa* / *Abhsipa*), which reads
+like a typo for one person, but the phones differ (`6370704001` / `9692030258`) and the source
+lists two SDPIDs, so neither record can be merged without losing a working number. Both are
+kept, 1.15 km apart. **Worth confirming with the field team**; if they are one doctor, drop
+`8860` and keep `9347`.
+
+**8 December intake — two doctors supplied two phone numbers each.** `phone` is a single value —
+`/api/locate` sends it to Zoho as `Doctor_Phone` and the UI builds a `tel:` link from it — so the
+first number is stored and the second is kept as `Alt Phone`, which the build ignores:
+
+| SDPID | Doctor | Stored | Alt |
+|------:|--------|--------|-----|
+| 6833 | Dr. Sabri Bhattacharya | 9437480666 | 9090963722 |
+| 8477 | Dr. Y Indira | 8099866696 | 9346781348 |
+
+**8 December intake — `IRC Village` is not in OSM; it resolves to Nayapalli.** Three records give
+*IRC Village* as their locality (SDPIDs `6600`, `6607`, `9774`). OSM has no feature of that name,
+but IRC Village is a colony inside **Nayapalli**, which OSM does carry as a surveyed
+neighbourhood node — so all three share `20.283191, 85.81867`. One locality, one coordinate, the
+same rule applied to Gaur City and Max Vaishali above. Note that `6607`'s supplied pincode is
+`751016` while the other two are `751015`; each `Pincode` field is left as supplied, so each still
+answers its own exact-pincode lookup.
+
+**8 December intake — address and pincode disagree on three records.** Each was geocoded from the
+**address**, the more specific of the two, with `Pincode` kept as supplied:
+
+| SDPID | Doctor | Pincode says | Address says | Geocoded to |
+|------:|--------|--------------|--------------|-------------|
+| 8643 | Dr. Tapan Pattanaik | `751003` | *Sum Ultimate, K8, Kalinga Nagar, Ghatikia* | SUM Ultimate Medicare Hospital (`751029`), 1.1 km from the 751003 centroid |
+| 6580 | Dr. Monalisa Nayak | `751009` | *Shree Hospital, Ravi talkies* | Shree Hospitals, Lewis Road (`751014`), 1.6 km out |
+| 6607 | Dr. Sujit Kumar Behera | `751016` | *Athana IVF Centre, IRC Village* | Nayapalli (`751015` side), 5.0 km out |
+
+**8 December intake — Mayflower Hospital, Sainikpuri: two doctors, one coordinate.** SDPIDs
+`91003` and `91004` give the same clinic and the same pincode `500062`. OSM carries the hospital
+by name at `17.483271, 78.552379` with postcode `500062`, so both sit on the building — the
+"one clinic, one coordinate" rule again. Their second line, *"also at Malla Reddy Hospital,
+500055 (Mon-Sat, 10am-3pm)"*, appears only for `91002` in the source and is kept in the address
+string; it is a second sitting, not a second record.
+
+**8 December intake — three facility names are not in OSM and fell through to the pincode.**
+*Novo care women's clinic* (`8642`), *Hi-Tech Medcial College & Hospital* (`9356`, spelt as
+supplied) and *Blue Wheel Hospital* (`8777`) return nothing, and their addresses name no locality
+OSM carries either, so each uses its pincode polygon. `751025` serves both 8642 and 9356, which is
+why those two share a coordinate without being at the same clinic.
+
+**Bhubaneswar pincodes carry a district placeholder — upstream GeoNames defect.** The same fault
+as Guwahati above, and it now affects the roster's third-largest city. Every `7510xx` post office
+in the GeoNames export sits at the identical point `20.09, 85.5114`: I R C Village, Saheed Nagar,
+Chandra Sekhar Pur and Sailashree Vihar all share it, and it is ~39 km south-west of the city
+they name (Bhubaneswar is ~`20.26, 85.84`). So `src/data/pincodes.json` places the whole of
+Bhubaneswar in the wrong place and `findWithinRadius("751016")` returns null at the default 30 km.
+No practical impact: all nine Bhubaneswar pincodes on the roster
+(`751002`, `751003`, `751007`, `751009`, `751010`, `751015`, `751016`, `751021`, `751025`) now carry
+doctors, so `findByLocation` answers them at tier 1, and `Bhubaneswar`, `751024` and `751030`
+resolve by city name and postal-district prefix. The doctors' own coordinates are unaffected —
+those come from Nominatim, not GeoNames. Cuttack (`753014`) is correct in the export.
+
+**Pincode `500044` absent from `src/data/pincodes.json` — upstream GeoNames defect.** The same
+shape as `201012` above: of the five post offices GeoNames lists for `500044`, only *Nallakunta*
+is in Hyderabad (`17.4171, 78.4772`); *Vidyanagar (Hyderabad)*, *New Nallakunta*,
+*Andhra Mahila Sabha* and *Ambernagar* are all stamped `17.9236, 79.6272`, roughly 150 km
+north-east near Warangal. `scripts/build-pincodes.mjs` averages a pincode's post offices, so the
+centroid lands ~108 km out and the 75 km keep-filter drops it. No practical impact: `500044` now
+has a doctor (SDPID `8477`), so `findByLocation` resolves it by exact pincode at tier 1.
+
+**`Secunderabad` is not a canonical city.** SDPIDs `91003` and `91004` give *Sainikpuri,
+Secunderabad* as their address, but their `City` field is `Hyderabad`, which is the spelling the
+roster uses for the whole conurbation. `canonicalCity("Secunderabad")` therefore misses, as do
+sub-locality names like `Kondapur` and `Sainikpuri` — pre-existing behaviour, not new here. Their
+pincodes (`500062`, `500084`) resolve at tier 1, and appointment-notify requires a city, so these
+records are reachable; a request naming only "Secunderabad" is not.
 
 ### By state
 
 | State | Doctors |
 |-------|--------:|
-| NCR | 48 |
-| WestUP | 48 |
-| Karnataka | 30 |
-| Punjab | 29 |
-| Jharkhand | 12 |
-| Odisha | 12 |
+| NCR | 54 |
+| WestUP | 49 |
+| Karnataka | 45 |
+| Punjab | 31 |
+| Odisha | 30 |
+| Jharkhand | 15 |
+| Telangana | 10 |
 | DL | 9 |
-| CH | 6 |
-| Telangana | 5 |
+| CH | 7 |
+| Assam | 1 |
 | Haryana | 1 |
-| **Total** | **200** |
+| **Total** | **252** |
 
 ### By city
 
 | City | Doctors |
 |------|--------:|
-| Agra | 48 |
-| Bengaluru | 30 |
-| Ghaziabad | 30 |
-| Ludhiana | 27 |
+| Agra | 49 |
+| Bengaluru | 43 |
+| Ghaziabad | 36 |
+| Bhubaneswar | 30 |
+| Ludhiana | 29 |
+| Ranchi | 14 |
 | NOIDA | 13 |
-| Bhubaneswar | 12 |
-| Ranchi | 11 |
+| Hyderabad | 10 |
 | Delhi | 9 |
 | Gurgaon | 5 |
-| Hyderabad | 5 |
 | Panchkula | 5 |
+| Kolar | 2 |
+| Mohali | 2 |
 | Zirakpur | 2 |
 | Ambala | 1 |
+| Guwahati | 1 |
 | Khunti | 1 |
-| Mohali | 1 |
 
 ---
 
@@ -3192,7 +4166,7 @@ This file is the source of truth. Regenerate `src/data/doctors.json` from it wit
 node scripts/build-doctors.mjs
 ```
 
-The script asserts an exact record count (currently 200) and fails loudly on a
+The script asserts an exact record count (currently 252) and fails loudly on a
 format change, so update `EXPECTED` there whenever the roster size changes.
 
 Then rebuild the radius table, which is defined relative to where the doctors are:

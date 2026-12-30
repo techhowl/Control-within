@@ -38,7 +38,7 @@ const METHODS = [
     ],
     cta: "Know More About Implants",
     ctaId: "btn_home_learnmore_implant",
-    image: "/implant_1.png",
+    image: "/implant_1.webp",
     imageMobile: "/implant_mobile.png",
     accent: "#614c91",
     href: "/implant",
@@ -61,7 +61,7 @@ const METHODS = [
     ],
     cta: "Know More About hIUS",
     ctaId: "btn_home_learnmore_ius",
-    image: "/IUS_1.png",
+    image: "/IUS_1.webp",
     imageMobile: "/IUS_mobile.png",
     accent: "#085b5c",
     href: "/ius",
@@ -101,12 +101,14 @@ function MethodCard({ m }) {
         style={{ backgroundColor: `${m.accent}50` }}
       >
         <img
+          loading="lazy"
           src={m.image}
           alt=""
           className="hidden h-full w-full object-contain p-10 pb-36 md:block"
           draggable={false}
         />
         <img
+          loading="lazy"
           src={m.imageMobile}
           alt=""
           className="block h-full w-full object-contain p-12 md:hidden"

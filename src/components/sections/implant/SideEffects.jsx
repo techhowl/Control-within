@@ -32,7 +32,8 @@ export default function SideEffects() {
     >
       {/* Faint hand watermark — decorative, sits behind the copy. */}
       <img
-        src="/newsection_implant_bg.png"
+        loading="lazy"
+        src="/newsection_implant_bg.webp"
         alt=""
         aria-hidden="true"
         draggable={false}

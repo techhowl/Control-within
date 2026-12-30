@@ -20,22 +20,22 @@ const PANELS = [
       {
         n: 1,
         text: "The implant releases a low, steady dose of etonogestrel.",
-        img: "/implant_process_1.png",
+        img: "/implant_process_1.webp",
       },
       {
         n: 2,
         text: "Ovulation stops, cervical mucus thickens - sperm cannot reach the egg.",
-        img: "/implant_process_2.png",
+        img: "/implant_process_2.webp",
       },
       {
         n: 3,
         text: "Thins uterine lining - fertilized egg cannot attach.",
-        img: "/implant_process_3.png",
+        img: "/implant_process_3.webp",
       },
       {
         n: 4,
         text: "Once removed, fertility returns quickly.",
-        img: "/implant_process_4.png",
+        img: "/implant_process_4.webp",
       },
     ],
   },
@@ -54,17 +54,17 @@ const PANELS = [
       {
         n: 1,
         text: "The hIUS releases a small amount of hormone locally inside the uterus.",
-        img: "IUS_process.png",
+        img: "/IUS_process.webp",
       },
       {
         n: 2,
         text: "Uterine lining thins, significantly reducing bleeding and pain.",
-        img: "implant_process_3.png",
+        img: "/implant_process_3.webp",
       },
       {
         n: 3,
         text: "Sperm is prevented from reaching the egg.",
-        img: "implant_process_2.png",
+        img: "/implant_process_2.webp",
       },
     ],
   },

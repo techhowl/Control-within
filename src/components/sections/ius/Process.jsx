@@ -17,22 +17,22 @@ const STEPS = [
   {
     title: "Prep",
     body: "You lie down comfortably. The doctor performs a pelvic exam and determines the size and position of the uterus. A speculum is gently placed, the cervix is cleaned and stabilized.",
-    image: "/ius_process_2.png",
+    image: "/ius_process_2.webp",
   },
   {
     title: "Insertion",
     body: "The doctor measures the depth and direction of the cervical canal and uterine cavity. The IUS is gently guided through the cervix into the uterus, the applicator removed, and the threads are trimmed.During insertion, most women feel a sharp, intense cramp that lasts about 30 to 90 seconds — the time it takes to place the device.",
-    image: "/ius_process_3.png",
+    image: "/ius_process_3.webp",
   },
   {
     title: "Confirmation",
     body: "The doctor checks placement. Two thin strings remain in the cervix (not visible externally).",
-    image: "/ius_process_4.png",
+    image: "/ius_process_4.webp",
   },
   {
     title: "Recovery",
     body: "The cramping fades to a dull ache for a few hours, similar to the first day of a period. Some cramping and light spotting for a day or two is normal. You can resume normal activity the same day.",
-    image: "/IUS-process-5.png",
+    image: "/IUS-process-5.webp",
   },
 ];
 

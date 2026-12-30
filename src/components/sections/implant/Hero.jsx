@@ -1,17 +1,24 @@
 import WhatsAppButton from "@/components/ui/WhatsAppButton";
 
+// 1x1 transparent GIF: the <img> fallback inside the <picture> below, so a phone
+// never downloads the desktop-only ribbon.
+const BLANK = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
+
 export default function Hero() {
   return (
     <section id="implant-hero" className="relative overflow-hidden bg-[#FCF8F5] lg:flex lg:min-h-screen lg:flex-col lg:justify-center">
       {/* Decorative ribbon swirl — desktop only. mix-blend-multiply drops the
           white matte so only the purple line shows over the background. */}
-      <img
-        src="/implant_hero_loop.webp"
-        alt=""
-        aria-hidden="true"
-        draggable={false}
-        className="pointer-events-none absolute -top-4 right-0 z-0 hidden w-[55%] max-w-[720px] select-none mix-blend-multiply md:block md:w-[46%]"
-      />
+      <picture className="contents">
+        <source media="(min-width: 768px)" srcSet="/implant_hero_loop.webp" />
+        <img
+          src={BLANK}
+          alt=""
+          aria-hidden="true"
+          draggable={false}
+          className="pointer-events-none absolute -top-4 right-0 z-0 hidden w-[55%] max-w-[720px] select-none mix-blend-multiply md:block md:w-[46%]"
+        />
+      </picture>
       {/* Mobile only — hero image as a full-bleed background behind the copy. */}
       <img
         src="/implant_hero_1.webp"

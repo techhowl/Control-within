@@ -37,7 +37,8 @@ export default function ControlWithinHero() {
         {/* Parallax Background */}
         <motion.div style={{ opacity }} className="absolute inset-0">
           <img
-            src="/about-1.png"
+            loading="lazy"
+            src="/about-1.webp"
             alt="Woman looking peaceful and confident"
             className="h-full w-full object-cover object-top"
           />

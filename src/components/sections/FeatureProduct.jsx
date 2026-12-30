@@ -124,7 +124,8 @@ export default function FeatureProduct() {
               <div className="absolute -inset-6 rounded-[6rem] bg-accent-light-2/30 blur-2xl" aria-hidden="true" />
               <div className="relative mx-auto h-[120px] w-[260px] overflow-hidden rounded-[7rem] shadow-hover md:h-[460px] md:w-[250px]">
                 <img
-                  src="/2ndfold.png"
+                  loading="lazy"
+                  src="/2ndfold.webp"
                   alt="Living confidently with long-term contraception"
                   className="h-full w-full object-cover"
                   draggable={false}

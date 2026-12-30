@@ -8,7 +8,7 @@ const IG_PROFILE = "https://www.instagram.com/control_within_official/";
 // Shown until the live Instagram posts load (or if the API isn't configured yet).
 const FALLBACK_CARDS = [
   { label: "Myth vs fact: the implant", img: "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=900&auto=format&fit=crop", href: IG_PROFILE },
-  { label: "What to expect at placement", img: "/hero_4.png", href: IG_PROFILE },
+  { label: "What to expect at placement", img: "/hero_4.webp", href: IG_PROFILE },
   { label: "Heavy periods? You’re not alone", img: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=900&auto=format&fit=crop", href: IG_PROFILE },
 ];
 
@@ -115,7 +115,7 @@ export default function Socials() {
               }}
               className="aspect-3/4 overflow-hidden rounded-3xl shadow-hover"
             >
-              <img src={card.img} alt="" className="h-full w-full object-cover" draggable={false} />
+              <img loading="lazy" src={card.img} alt="" className="h-full w-full object-cover" draggable={false} />
               {/* Captions and dark gradient overlay removed */}
             </motion.button>
           );

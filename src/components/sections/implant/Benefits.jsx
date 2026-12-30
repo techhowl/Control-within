@@ -86,7 +86,8 @@ export default function Benefits() {
                 className="absolute inset-0 -z-10 scale-110 rounded-full bg-accent-light-2/40 blur-2xl"
               />
               <img
-                src="/implant_2ndfold.png"
+                loading="lazy"
+                src="/implant_2ndfold-v2.webp"
                 alt="Illustration of the contraceptive implant placed just under the skin of the upper arm"
                 className="h-56 w-56 rounded-full object-cover"
                 draggable={false}
@@ -124,7 +125,8 @@ export default function Benefits() {
                 className="absolute inset-0 -z-10 scale-110 rounded-full bg-accent-light-2/40 blur-2xl"
               />
               <img
-                src="/implant_2ndfold.png"
+                loading="lazy"
+                src="/implant_2ndfold-v2.webp"
                 alt="Illustration of the contraceptive implant placed just under the skin of the upper arm"
                 className="h-64 w-64 rounded-full object-cover md:h-72 md:w-72 lg:h-80 lg:w-80"
                 draggable={false}

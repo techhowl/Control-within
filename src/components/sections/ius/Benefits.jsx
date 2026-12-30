@@ -75,7 +75,8 @@ export default function Benefits() {
                 className="absolute inset-0 -z-10 scale-110 rounded-full bg-accent-light-2/40 blur-2xl"
               />
               <img
-                src="/ius_2ndfold.png"
+                loading="lazy"
+                src="/ius_2ndfold.webp"
                 alt="Illustration of the hormonal IUS placed inside the uterus"
                 className="h-56 w-56 rounded-full object-cover"
                 draggable={false}
@@ -113,7 +114,8 @@ export default function Benefits() {
                 className="absolute inset-0 -z-10 scale-110 rounded-full bg-accent-light-2/40 blur-2xl"
               />
               <img
-                src="/ius_2ndfold.png"
+                loading="lazy"
+                src="/ius_2ndfold.webp"
                 alt="Illustration of the hormonal IUS placed inside the uterus"
                 className="h-64 w-64 rounded-full object-cover md:h-72 md:w-72 lg:h-80 lg:w-80"
                 draggable={false}
